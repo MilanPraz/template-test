@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_items_author",
+  "info": {
+    "displayName": "author",
+    "description": ""
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "dob": {
+      "type": "date"
+    }
+  }
+}

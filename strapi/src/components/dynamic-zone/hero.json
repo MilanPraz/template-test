@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_dynamic_zone_hero",
+  "info": {
+    "displayName": "Hero",
+    "description": ""
+  },
+  "attributes": {
+    "cmp_variant": {
+      "type": "string",
+      "required": true
+    },
+    "sectionId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "primary_buttons": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "badge": {
+      "type": "string"
+    }
+  }
+}

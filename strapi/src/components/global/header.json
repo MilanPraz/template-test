@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_global_header",
+  "info": {
+    "displayName": "Navbar",
+    "description": ""
+  },
+  "attributes": {
+    "cmp_variant": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "lightLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "darkLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "buttons": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    }
+  }
+}

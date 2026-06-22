@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_dynamic_zone_dynamic_component_renderers",
+  "info": {
+    "displayName": "Dynamic Component Renderer"
+  },
+  "options": {},
+  "attributes": {
+    "cmp_variant": {
+      "type": "string",
+      "required": true
+    },
+    "dynamicComponent": {
+      "type": "string"
+    },
+    "pageSize": {
+      "type": "integer"
+    },
+    "isPageDetail": {
+      "type": "boolean"
+    },
+    "layout": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.layout-options"
+    },
+    "contentType": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
+

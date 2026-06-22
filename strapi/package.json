@@ -1,0 +1,57 @@
+{
+  "name": "strapi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XSite Strapi Backend",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "get:api-token": "node ./scripts/get-token.js",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry",
+    "seed": "node ./scripts/main.js"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.32.0",
+    "@strapi/plugin-users-permissions": "5.32.0",
+    "strapi-provider-email-resend": "^1.0.4",
+    "@strapi/strapi": "5.32.0",
+    "@strapi/utils": "^5.20.0",
+    "better-sqlite3": "11.3.0",
+    "fs-extra": "^11.3.2",
+    "mime-types": "^2.1.27",
+    "pg": "^8.16.3",
+    "pluralize": "^8.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "strapi-plugin-navigation": "^3.2.0",
+    "styled-components": "^6.0.0",
+    "strapi-import-export": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "axios": "^1.12.2",
+    "baseline-browser-mapping": "^2.9.15",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "author": {
+    "name": "Sandip Shrestha",
+    "email": "sandipstha139@gmail.com"
+  },
+  "strapi": {
+    "uuid": "87ee2449-aa07-4c90-a180-c5cd4b41c324",
+    "installId": "ad00e857b836da9e2ed8f74ddba205db39078e881e9f8846704a54d9e621bbd6"
+  }
+}

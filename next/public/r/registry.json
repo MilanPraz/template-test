@@ -1,0 +1,74 @@
+{
+  "hero:hero": {
+    "key": "hero:hero",
+    "category": "hero",
+    "component": "hero",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-hero"
+  },
+  "blog:blog1-list": {
+    "key": "blog:blog1-list",
+    "category": "blog",
+    "component": "blog1",
+    "kind": "collection",
+    "role": "list",
+    "package": "@xsite/ui-blog1/list"
+  },
+  "blog:blog1-detail": {
+    "key": "blog:blog1-detail",
+    "category": "blog",
+    "component": "blog1",
+    "kind": "collection",
+    "role": "detail",
+    "package": "@xsite/ui-blog1/detail"
+  },
+  "hero:hero1": {
+    "key": "hero:hero1",
+    "category": "hero",
+    "component": "hero1",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-hero1"
+  },
+  "about:about1": {
+    "key": "about:about1",
+    "category": "about",
+    "component": "about1",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-about1"
+  },
+  "header:header1": {
+    "key": "header:header1",
+    "category": "header",
+    "component": "header1",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-header1"
+  },
+  "footer:footer1": {
+    "key": "footer:footer1",
+    "category": "footer",
+    "component": "footer1",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-footer1"
+  },
+  "grid:grid1": {
+    "key": "grid:grid1",
+    "category": "grid",
+    "component": "grid1",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-grid1"
+  },
+  "stat:stat2": {
+    "key": "stat:stat2",
+    "category": "stat",
+    "component": "stat2",
+    "kind": "component",
+    "role": null,
+    "package": "@xsite/ui-stat2"
+  }
+}

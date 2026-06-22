@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_layout-options",
+  "info": {
+    "displayName": "Layout Options",
+    "description": "Controls grid/list layout and responsive columns"
+  },
+  "options": {},
+  "attributes": {
+    "layout": {
+      "type": "enumeration",
+      "enum": ["grid", "list"],
+      "default": "grid",
+      "required": true
+    },
+
+    "gap": {
+      "type": "enumeration",
+      "enum": ["gap-2", "gap-4", "gap-6", "gap-8", "gap-10", "gap-12"],
+      "default": "gap-6"
+    },
+
+    "itemsPerRow": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.layout-grid-columns"
+    }
+  }
+}
+

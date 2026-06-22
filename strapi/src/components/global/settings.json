@@ -1,0 +1,16 @@
+{
+  "collectionName": "global_settings",
+  "info": {
+    "displayName": "Settings",
+    "icon": "cog",
+    "description": "Global settings component for the website"
+  },
+  "options": {},
+  "attributes": {
+    "email": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.email"
+    }
+  }
+}

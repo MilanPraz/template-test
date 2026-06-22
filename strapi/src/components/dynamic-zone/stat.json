@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_dynamic_zone_stat",
+  "info": {
+    "displayName": "Stat",
+    "description": ""
+  },
+  "attributes": {
+    "cmp_variant": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "sectionId": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "coverImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "items": {
+      "type": "component",
+      "component": "items.stat-item",
+      "repeatable": true
+    }
+  }
+}

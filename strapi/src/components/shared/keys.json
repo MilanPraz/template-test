@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_settings_keys",
+  "info": {
+    "displayName": "Keys"
+  },
+  "attributes": {
+    "googleAnalyticsId": {
+      "type": "string"
+    }
+  }
+}

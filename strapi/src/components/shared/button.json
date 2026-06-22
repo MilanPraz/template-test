@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_shared_button",
+  "info": {
+    "displayName": "Button",
+    "description": ""
+  },
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "target": {
+      "type": "enumeration",
+      "enum": [
+        "_self",
+        "_blank",
+        "_parent",
+        "_top"
+      ],
+      "default": "_self"
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "default",
+        "secondary",
+        "outline",
+        "ghost",
+        "link",
+        "destructive",
+        "text"
+      ],
+      "default": "default"
+    },
+    "size": {
+      "type": "enumeration",
+      "enum": [
+        "default",
+        "sm",
+        "lg",
+        "icon"
+      ],
+      "default": "default"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

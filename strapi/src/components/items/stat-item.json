@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_items_stat_item",
+  "info": {
+    "displayName": "Stat Item",
+    "description": ""
+  },
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

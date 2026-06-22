@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_dynamic_zone_grid",
+  "info": {
+    "displayName": "Grid",
+    "description": ""
+  },
+  "attributes": {
+    "cmp_variant": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "sectionId": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "badge": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "buttons": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "imageOnLeft": {
+      "type": "boolean"
+    }
+  }
+}

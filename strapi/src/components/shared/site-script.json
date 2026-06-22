@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_settings_site_scripts",
+  "info": {
+    "displayName": "Site Script"
+  },
+  "attributes": {
+    "scriptId": {
+      "type": "string",
+      "required": true
+    },
+    "enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["analytics", "marketing", "chat", "maps", "support", "custom"],
+      "required": true
+    },
+    "src": {
+      "type": "string"
+    },
+    "componentHtml": {
+      "type": "text"
+    },
+    "inlineScript": {
+      "type": "text"
+    },
+    "strategy": {
+      "type": "enumeration",
+      "enum": ["beforeInteractive", "afterInteractive", "lazyOnload", "worker"],
+      "default": "afterInteractive"
+    },
+    "includeRoutes": {
+      "type": "json"
+    },
+    "excludeRoutes": {
+      "type": "json"
+    },
+    "attributes": {
+      "type": "json"
+    }
+  }
+}

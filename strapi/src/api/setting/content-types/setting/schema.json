@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "settings",
+  "info": {
+    "singularName": "setting",
+    "pluralName": "settings",
+    "displayName": "Setting",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "themeSwitcher": {
+      "type": "component",
+      "component": "shared.theme-switcher",
+      "repeatable": false
+    },
+    "keys": {
+      "type": "component",
+      "component": "shared.keys",
+      "repeatable": false
+    },
+    "scripts": {
+      "type": "component",
+      "component": "shared.site-script",
+      "repeatable": true
+    }
+  }
+}

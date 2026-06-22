@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "news_letter_subscribers",
+  "info": {
+    "singularName": "news-letter-subscriber",
+    "pluralName": "news-letter-subscribers",
+    "displayName": "News Letter Subscriber"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "email": {
+      "type": "string",
+      "required": true
+    },
+    "isSubscribed": {
+      "type": "boolean"
+    },
+    "frist_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "token": {
+      "type": "string"
+    },
+    "subscribedAt": {
+      "type": "datetime"
+    },
+    "unsubscribedAt": {
+      "type": "datetime"
+    },
+    "metadata": {
+      "type": "json"
+    }
+  }
+}
+
